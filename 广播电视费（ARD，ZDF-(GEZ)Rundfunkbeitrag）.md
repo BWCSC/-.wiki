@@ -20,7 +20,7 @@ wenn Sie seit Januar 2013 länger als sechs Monate mit Rundfunk-Zwangsabgaben im
 
 目前，多数法律专家都认为，此费用的收取是违反宪法的。并且从12年开始已经提起了诉讼。但是到BGH做出裁决，不知道要猴年马月。。。所以目前来说，理想的方式是采取Zahlung unter Vorbehalt的方式。即支付的保留，一旦今后认定违宪，没有了法律依据，你可以把你付的钱要回来。
 
-#####6.为了造福全体刘德华，把律师的模板贴出来
+#####5.为了造福全体刘德华，把律师的模板贴出来
 
 Mustervorlage: Vorbehaltserklärung für Neuanmelder
 
@@ -64,7 +64,7 @@ Unterschrift
 
 无法复制粘黏的，到博客估计可以。把这个连同你的申报表一起挂号寄出。另外要保留一份kopie。以后可能会收到对方的来信，说你这个无效或者blabla... 无视即可。根据BVerwG VII C 3.71 只要当支付信上以Bescheid 并且有Rechtsbehelfsbelehrung的情况下，才属于行政法院的管辖范畴。但是我们收到的所有来自GEZ的信件，都没有这个。所以属于民事范畴。根据判决，在民事范畴可以采用保留支付的方式。
 
-#####7.最后提一下支付的方式，千万别选Lastschrift. 尽量选转账，虽然麻烦点，也没啥，你可以自己去银行办个Dauerauftrag,跟付房租一样，你可以随时终止。记住要在Verwendungszweck 里写上 "Zahlg. u. Vorbeh. gem. Schr. v. XX.XX.201X" 。（楼主注：XX.XX.201X为签署声明时签的日期）
+#####6.最后提一下支付的方式，千万别选Lastschrift. 尽量选转账，虽然麻烦点，也没啥，你可以自己去银行办个Dauerauftrag,跟付房租一样，你可以随时终止。记住要在Verwendungszweck 里写上 "Zahlg. u. Vorbeh. gem. Schr. v. XX.XX.201X" 。（楼主注：XX.XX.201X为签署声明时签的日期）
 
 另外，不要再问我到底该不该去申报，扔了不管可不可以，我把相关规定已经贴出来了。这个风险只能自己判断，但是采取上述的保留支付方式，是目前我们能找到的最好的解决办法了。
 
